@@ -1,0 +1,7 @@
+GammaRay Studio — accuracy self-test 2026-11-24 10:34
+Overall accuracy against the TRUE map (cells, 150 m grid); check points = field_checkpoints.shp
+
+project                   original   refined   +ground  pts orig   pts +gr
+curnamona_mt_painter         0.681     0.752     0.775     0.559     0.648
+
+Expected (docs/basis/10 §4): refined 0.695 / 0.746 / 0.752, with ground 0.710 / 0.758 / 0.775, no-harm ≥ 0.995.

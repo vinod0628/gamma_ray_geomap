@@ -1,0 +1,427 @@
+{
+  "format": "gamma-project",
+  "version": 1,
+  "name": "curnamona_mt_painter",
+  "crs": "PROJCS[\"GDA94 / MGA zone 54\",GEOGCS[\"GDA94\",DATUM[\"Geocentric Datum of Australia 1994\",SPHEROID[\"GRS 1980\",6378137,298.257222101]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"4283\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",141],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",10000000],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"28354\"]]",
+  "cell_size": 30.0,
+  "extent": [
+    333000.0,
+    6650460.0,
+    378300.0,
+    6700800.0
+  ],
+  "nodata": -9999.0,
+  "layers": [
+    {
+      "type": "survey",
+      "name": "mt_painter_survey",
+      "path": "data/mt_painter_survey.gpkg",
+      "visible": true,
+      "style": {
+        "color": "#ffd54f",
+        "edgecolor": "none",
+        "markersize": 6,
+        "marker": "o",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "graduated",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {
+          "field": "K",
+          "cmap": "turbo",
+          "vmin": 1.133532,
+          "vmax": 5.906548000000003,
+          "size": 6.0
+        }
+      },
+      "meta": {
+        "file": "E:\\Workspace\\gamma-ray\\demo_data\\curnamona_mt_painter\\processed\\gamma.csv",
+        "notes": [
+          "z = ground elevation (m); TC = dose rate (nGy/h)"
+        ]
+      }
+    },
+    {
+      "type": "vector",
+      "name": "field_checkpoints",
+      "path": "../cases/field_checkpoints.shp",
+      "visible": false,
+      "style": {
+        "color": "#ffffff",
+        "edgecolor": "#000000",
+        "markersize": 10,
+        "marker": "^",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "ground_survey",
+      "path": "../cases/ground_survey.shp",
+      "visible": true,
+      "style": {
+        "color": "#ffd600",
+        "edgecolor": "#000000",
+        "markersize": 16,
+        "marker": "o",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "faults",
+      "path": "../cases/faults_original.shp",
+      "visible": true,
+      "style": {
+        "color": "#d32f2f",
+        "linewidth": 0.9,
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "geology_original",
+      "path": "../cases/geology_original.shp",
+      "visible": true,
+      "style": {
+        "facecolor": "none",
+        "edgecolor": "#b0bec5",
+        "linewidth": 0.8,
+        "opacity": 0.55
+      },
+      "symbology": {
+        "renderer": "categorized",
+        "unique": {},
+        "categorized": {
+          "field": "LITHGRP",
+          "method": "unique",
+          "cmap": "tab20",
+          "classes": [
+            {
+              "value": "Arenite / siliciclastic sediment",
+              "label": "Arenite / siliciclastic sediment",
+              "count": 1,
+              "color": "#1f77b4",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Argillaceous sediment (shale/siltstone)",
+              "label": "Argillaceous sediment (shale/siltstone)",
+              "count": 1,
+              "color": "#aec7e8",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Felsic intrusive",
+              "label": "Felsic intrusive",
+              "count": 1,
+              "color": "#ff7f0e",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Metamorphic / metasomatic",
+              "label": "Metamorphic / metasomatic",
+              "count": 1,
+              "color": "#ffbb78",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Q3-Q4 sediments",
+              "label": "Q3-Q4 sediments",
+              "count": 1,
+              "color": "#2ca02c",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Regolith (Cenozoic cover)",
+              "label": "Regolith (Cenozoic cover)",
+              "count": 1,
+              "color": "#98df8a",
+              "edgecolor": "#404040"
+            }
+          ]
+        },
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "ANSWER_KEY_4_fault_errors",
+      "path": "../cases/answer_key/4_fault_errors.shp",
+      "visible": false,
+      "style": {
+        "color": "#d500f9",
+        "linewidth": 1.4,
+        "facecolor": "none",
+        "edgecolor": "#d500f9",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "ANSWER_KEY_3_boundary_errors",
+      "path": "../cases/answer_key/3_boundary_errors.shp",
+      "visible": false,
+      "style": {
+        "facecolor": "none",
+        "edgecolor": "#d500f9",
+        "linewidth": 1.4,
+        "color": "#d500f9",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "ANSWER_KEY_2_mislabelled_polygons",
+      "path": "../cases/answer_key/2_mislabelled_polygons.shp",
+      "visible": false,
+      "style": {
+        "facecolor": "none",
+        "edgecolor": "#d500f9",
+        "linewidth": 1.4,
+        "color": "#d500f9",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "ANSWER_KEY_1_cover_areas",
+      "path": "../cases/answer_key/1_cover_areas.shp",
+      "visible": false,
+      "style": {
+        "facecolor": "none",
+        "edgecolor": "#d500f9",
+        "linewidth": 1.4,
+        "color": "#d500f9",
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "TRUE_fault_map (reference)",
+      "path": "../processed/faults.shp",
+      "visible": false,
+      "style": {
+        "color": "#7b1fa2",
+        "linewidth": 0.9,
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": "single",
+        "unique": {},
+        "categorized": {},
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "vector",
+      "name": "geology_TRUE (reference for validation)",
+      "path": "../processed/geology.shp",
+      "visible": false,
+      "style": {
+        "facecolor": "none",
+        "edgecolor": "#b0bec5",
+        "linewidth": 0.8,
+        "opacity": 0.55
+      },
+      "symbology": {
+        "renderer": "categorized",
+        "unique": {},
+        "categorized": {
+          "field": "LITHGRP",
+          "method": "unique",
+          "cmap": "tab20",
+          "classes": [
+            {
+              "value": "Arenite / siliciclastic sediment",
+              "label": "Arenite / siliciclastic sediment",
+              "count": 1,
+              "color": "#1f77b4",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Argillaceous sediment (shale/siltstone)",
+              "label": "Argillaceous sediment (shale/siltstone)",
+              "count": 1,
+              "color": "#aec7e8",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Felsic intrusive",
+              "label": "Felsic intrusive",
+              "count": 1,
+              "color": "#ff7f0e",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Metamorphic / metasomatic",
+              "label": "Metamorphic / metasomatic",
+              "count": 1,
+              "color": "#ffbb78",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Q3-Q4 sediments",
+              "label": "Q3-Q4 sediments",
+              "count": 1,
+              "color": "#2ca02c",
+              "edgecolor": "#404040"
+            },
+            {
+              "value": "Regolith (Cenozoic cover)",
+              "label": "Regolith (Cenozoic cover)",
+              "count": 1,
+              "color": "#98df8a",
+              "edgecolor": "#404040"
+            }
+          ]
+        },
+        "labels": {
+          "enabled": false,
+          "field": null,
+          "size": 8.0,
+          "color": "#202020",
+          "family": ""
+        },
+        "graduated": {}
+      }
+    },
+    {
+      "type": "raster",
+      "name": "dem",
+      "path": "../processed/dem.tif",
+      "visible": true,
+      "categorical": false,
+      "style": {
+        "cmap": "terrain",
+        "vmin": 41.42589698791504,
+        "vmax": 696.3360986328125,
+        "opacity": 1.0
+      },
+      "symbology": {
+        "renderer": null,
+        "single_color": "#4f8fd6",
+        "unique": {
+          "cmap": null,
+          "colors": {},
+          "labels": {}
+        },
+        "categorized": {}
+      }
+    }
+  ]
+}

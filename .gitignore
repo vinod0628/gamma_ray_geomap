@@ -1,0 +1,7 @@
+.venv/
+whl/
+distribute/
+__pycache__/
+*.pyc
+python/tests/_test_settings.ini
+demo_data/*/raw/

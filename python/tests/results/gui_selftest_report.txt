@@ -1,0 +1,13 @@
+
+== Donegal, Ireland (GSI Tellus airborne survey)  (2026-11-24 11:24)
+   geomap_1124_111847_geomap: overall_accuracy: 0.558
+   geomap_1124_111847_geomap: kappa (for reference only): 0.466
+   geomap_1124_111847_geomap: overall_accuracy_ci95_low: 0.472
+   geomap_1124_111847_geomap: overall_accuracy_ci95_high: 0.641
+   geology_original: overall_accuracy: 0.561
+   geology_original: kappa (for reference only): 0.495
+   geology_original: overall_accuracy_ci95_low: 0.484
+   geology_original: overall_accuracy_ci95_high: 0.635
+   McNemar p_value: 0.000
+   original vs true — overall_accuracy: 0.697
+   refined vs true — overall_accuracy: 0.628

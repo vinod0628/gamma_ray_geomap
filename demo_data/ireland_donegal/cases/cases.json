@@ -1,0 +1,48 @@
+{
+  "area": "ireland_donegal",
+  "field": "LITHGRP",
+  "true_map": "processed/geology.shp",
+  "cell_m": 50.0,
+  "seed": 2026,
+  "errors": {
+    "cover": "1 — contacts not confirmed (hidden by Q3–Q4 sediments)",
+    "mislabel": "2 — lithology recorded incorrectly",
+    "boundaries": "3 — boundaries between lithologies recorded incorrectly",
+    "faults": "4 — missing faults"
+  },
+  "files": {
+    "geology_original": "cases/geology_original.shp",
+    "faults_original": "cases/faults_original.shp",
+    "answer_key_cover": "cases/answer_key/1_cover_areas.shp",
+    "answer_key_mislabel": "cases/answer_key/2_mislabelled_polygons.shp",
+    "answer_key_boundaries": "cases/answer_key/3_boundary_errors.shp",
+    "answer_key_faults": "cases/answer_key/4_fault_errors.shp",
+    "field_checkpoints": "cases/field_checkpoints.shp",
+    "ground_survey": "cases/ground_survey.shp"
+  },
+  "statistics": {
+    "shift_m": 2400.0,
+    "mislabel_fraction": 0.04,
+    "cover_fraction": 0.12,
+    "cover_km2": 151.8733,
+    "polygons_relabelled": 32,
+    "relabelled_km2": 47.8962,
+    "boundary_error_km2": 226.5248,
+    "faults_kept": 45,
+    "faults_missing": 58,
+    "faults_displaced": 10,
+    "fault_key_length_km": 252.8119,
+    "original_oa": 0.6773,
+    "share_cover": 0.1114,
+    "share_mislabel": 0.0351,
+    "share_boundaries": 0.1667,
+    "share_boundaries_fault_related": 0.0188
+  },
+  "ground_survey": {
+    "points": 80,
+    "lithology": 54,
+    "contact": 15,
+    "fault": 11,
+    "in_cover_sediments": 8
+  }
+}

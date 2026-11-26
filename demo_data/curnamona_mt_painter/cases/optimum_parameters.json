@@ -1,0 +1,84 @@
+{
+  "area": "curnamona_mt_painter",
+  "case": "combined (all four error types)",
+  "grid_cell_m": 150.0,
+  "original_map_oa": 0.681,
+  "recommended_oa": 0.7487,
+  "optimum_oa": 0.7686,
+  "optimum_points_oa": 0.632,
+  "original_points_oa": 0.5593,
+  "cover_oa": 0.674038170251439,
+  "boundary_oa": 0.10905587668593449,
+  "mislabelled_oa": 0.29237668161434976,
+  "correct_zone_oa": 0.9871387579422013,
+  "parameters": {
+    "min_change_width_m": -1.0,
+    "target_precision": 0.9,
+    "pair_lr_min": 5.0,
+    "candidate_radius_m": -1.0,
+    "legacy_evidence": true,
+    "mrf_beta": 2.0,
+    "audit_apply": false,
+    "feature_selection": false,
+    "features": "GEN",
+    "model": "rf",
+    "auto_threshold": true,
+    "map_scale": 0,
+    "target_scale": 0,
+    "data_resolution_m": "ls",
+    "smooth_contacts": true,
+    "polygon_audit": true
+  },
+  "history": [
+    {
+      "step": "start (recommended)",
+      "oa": 0.7487466520156583
+    },
+    {
+      "step": "r1_min_change_width_m=-1.0",
+      "oa": 0.7561637250188861
+    },
+    {
+      "step": "r1_mrf_beta=2.0",
+      "oa": 0.7632374150127051
+    },
+    {
+      "step": "r1_features=GEN",
+      "oa": 0.7685598516585399
+    }
+  ],
+  "minutes": 103.0,
+  "tuned_optimum": {
+    "oa": 0.7686,
+    "parameters": {
+      "min_change_width_m": -1.0,
+      "target_precision": 0.9,
+      "pair_lr_min": 5.0,
+      "candidate_radius_m": -1.0,
+      "legacy_evidence": true,
+      "mrf_beta": 2.0,
+      "audit_apply": false,
+      "feature_selection": false,
+      "features": "GEN",
+      "model": "rf",
+      "auto_threshold": true,
+      "map_scale": 0,
+      "target_scale": 0,
+      "data_resolution_m": "ls",
+      "smooth_contacts": true,
+      "polygon_audit": true
+    },
+    "no_harm_test_oa_on_a_perfect_map": 0.969,
+    "note": "tuned against the TRUE map of this test case; switching the minimum change width off damages a correct map \u2014 use only where the original map is known to be poor"
+  },
+  "recommended_default": {
+    "oa": 0.7522,
+    "parameters": "pipeline.RECOMMENDED (MRF beta 2, minimum change width auto = 1.25 x line spacing, original map as evidence)",
+    "no_harm_test_oa_on_a_perfect_map": 1.0
+  },
+  "data_ceiling_oa": {
+    "base_layers": 0.642,
+    "with_local_contrast": 0.668,
+    "note": "Random Forest trained on the TRUE map, spatial block CV: the most the survey + terrain data can predict on their own"
+  }
+}

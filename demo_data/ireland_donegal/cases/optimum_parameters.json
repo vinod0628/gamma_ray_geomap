@@ -1,0 +1,80 @@
+{
+  "area": "ireland_donegal",
+  "case": "combined (all four error types)",
+  "grid_cell_m": 150.0,
+  "original_map_oa": 0.7018,
+  "recommended_oa": 0.7426,
+  "optimum_oa": 0.7519,
+  "optimum_points_oa": 0.5673,
+  "original_points_oa": 0.561,
+  "cover_oa": 0.38592917580695707,
+  "boundary_oa": 0.08229779812513625,
+  "mislabelled_oa": 0.49773299748110833,
+  "correct_zone_oa": 0.9878119254005778,
+  "parameters": {
+    "min_change_width_m": -1.0,
+    "target_precision": 0.9,
+    "pair_lr_min": 5.0,
+    "candidate_radius_m": -1.0,
+    "legacy_evidence": true,
+    "mrf_beta": 2.0,
+    "audit_apply": false,
+    "feature_selection": false,
+    "features": "BASE",
+    "model": "rf",
+    "auto_threshold": true,
+    "map_scale": 0,
+    "target_scale": 0,
+    "data_resolution_m": "ls",
+    "smooth_contacts": true,
+    "polygon_audit": true
+  },
+  "history": [
+    {
+      "step": "start (recommended)",
+      "oa": 0.7426182341305521
+    },
+    {
+      "step": "r1_min_change_width_m=-1.0",
+      "oa": 0.746016903434634
+    },
+    {
+      "step": "r1_mrf_beta=2.0",
+      "oa": 0.7518791584247437
+    }
+  ],
+  "minutes": 134.2,
+  "tuned_optimum": {
+    "oa": 0.7519,
+    "parameters": {
+      "min_change_width_m": -1.0,
+      "target_precision": 0.9,
+      "pair_lr_min": 5.0,
+      "candidate_radius_m": -1.0,
+      "legacy_evidence": true,
+      "mrf_beta": 2.0,
+      "audit_apply": false,
+      "feature_selection": false,
+      "features": "BASE",
+      "model": "rf",
+      "auto_threshold": true,
+      "map_scale": 0,
+      "target_scale": 0,
+      "data_resolution_m": "ls",
+      "smooth_contacts": true,
+      "polygon_audit": true
+    },
+    "no_harm_test_oa_on_a_perfect_map": 0.954,
+    "note": "tuned against the TRUE map of this test case; switching the minimum change width off damages a correct map \u2014 use only where the original map is known to be poor"
+  },
+  "recommended_default": {
+    "oa": 0.7461,
+    "parameters": "pipeline.RECOMMENDED (MRF beta 2, minimum change width auto = 1.25 x line spacing, original map as evidence)",
+    "no_harm_test_oa_on_a_perfect_map": 1.0
+  },
+  "data_ceiling_oa": {
+    "base_layers": 0.559,
+    "with_local_contrast": 0.608,
+    "note": "Random Forest trained on the TRUE map, spatial block CV: the most the survey + terrain data can predict on their own"
+  }
+}

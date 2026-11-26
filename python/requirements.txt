@@ -1,0 +1,30 @@
+# GammaRay Studio — direct dependencies (Python 3.10, Windows x64).
+# Exact resolved set: requirements-lock.txt (written by tools/build_offline_env.py / pip freeze)
+# Online install:   python -m pip install -r requirements.txt
+# Offline install:  install_env.bat  (uses the wheels in ..\whl\ prepared by prepare_offline.bat)
+
+# core numerics
+numpy>=2.2,<2.3
+scipy>=1.15,<1.16
+pandas>=2.2,<2.4
+
+# geospatial I/O and processing (GDAL is bundled in the rasterio / pyogrio wheels)
+rasterio>=1.4.3,<1.5
+pyogrio>=0.10,<0.12
+geopandas>=1.0,<1.2
+shapely>=2.1,<2.2
+pyproj>=3.7,<3.8
+scikit-image>=0.24,<0.26
+
+# statistics & machine learning
+scikit-learn>=1.6,<1.8
+
+# visualisation, utilities
+matplotlib>=3.9,<3.11
+openpyxl>=3.1,<3.2
+
+# GUI + testing + packaging
+PyQt5==5.15.11
+QtAwesome>=1.4,<1.5
+pytest>=8,<10
+pyinstaller>=6.10,<7
